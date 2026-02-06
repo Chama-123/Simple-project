@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Clone Repo') {
             steps {
-                git 'https://github.com/yourusername/simple-devops-project.git'
+                git 'https://github.com/Chama-123/Simple-project.git'
             }
         }
 
